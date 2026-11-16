@@ -73,7 +73,7 @@ save it as a new PNG file.
 ## The material file
 
 Each custom material is a small `.iw8mat.json` file. The Material Editor writes it for you, but you can also edit it
-by hand; the fields are listed in [[Entity Keys|Entity-Keys]] under "Custom material files".
+by hand; the fields are listed in [Entity Keys](Entity-Keys) under "Custom material files".
 
 ## Sharing
 

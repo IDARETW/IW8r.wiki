@@ -46,4 +46,4 @@ back.
 Deploying keeps the previous version of a map, so **Compile > Revert Last Deploy** can restore it.
 
 Edited stock maps replace the game's own files while they are installed. Install and restore them only with the
-commands in **File > Stock Map**; see [[Editing Stock Maps|Editing-Stock-Maps]].
+commands in **File > Stock Map**; see [Editing Stock Maps](Editing-Stock-Maps).

@@ -38,7 +38,7 @@ If nothing changed since the last successful build, the zones are reused and the
 - the minimap scale and, if needed, the compass rotation;
 - the distance between ladder rungs;
 - the exposure;
-- the game modes the map supports (see [[Spawns and Game Modes|Spawns-and-Game-Modes]]).
+- the game modes the map supports (see [Spawns and Game Modes](Spawns-and-Game-Modes)).
 
 ![Map Info](images/map_info.png)
 
@@ -101,4 +101,4 @@ other files, such as the loading screen and camera paths. **File > Import Map Pa
 ## Building from the command line
 
 `IW8Radiant.exe --compile <map> --out <folder>` builds a map without opening the window. See
-[[Command Line|Command-Line]].
+[Command Line](Command-Line).

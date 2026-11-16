@@ -16,7 +16,7 @@ changed since your last save, use **File > Compare With Last Saved Backup (.bak)
 
 **The game is not found.**
 Open **Help > First-Run Setup** and press **Detect**, or choose the folder that contains `game_dx12_ship_replay.exe`
-with **Browse**. See [[First-Run Setup|First-Run-Setup]].
+with **Browse**. See [First-Run Setup](First-Run-Setup).
 
 **The first time I open a stock map or a browser, it takes a while.**
 The editor reads the data from the game once and keeps it in its cache. Later it opens quickly.
@@ -58,7 +58,7 @@ Make sure the map was deployed (Ctrl+F7) and that the game was started with a cl
 
 **I spawn in the wrong place, or the map does not load in a game mode.**
 Check that the map has spawns for that mode. **Tools > Check Map** lists missing spawns, and the **IW8 Spawns** panel
-shows the spawns of each mode. See [[Spawns and Game Modes|Spawns-and-Game-Modes]].
+shows the spawns of each mode. See [Spawns and Game Modes](Spawns-and-Game-Modes).
 
 **An edited stock map is invisible or its minimap is blank.**
 Restore the map with **File > Stock Map > Restore Stock Map In Game**, then install it again with **Install Edited

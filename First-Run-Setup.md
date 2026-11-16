@@ -38,5 +38,5 @@ A status next to each path shows whether the file was found.
 
 ## What's next
 
-Open the tutorial map and follow [[Your First Map|Your-First-Map]], or read the
-[[Interface Overview|Interface-Overview]] first.
+Open the tutorial map and follow [Your First Map](Your-First-Map), or read the
+[Interface Overview](Interface-Overview) first.

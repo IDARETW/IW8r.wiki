@@ -29,5 +29,5 @@ Decals are drawn on top of the surfaces beneath them without changing their geom
 
 - Keep the box shallow so that the decal does not reach surfaces behind the one you want.
 - Your own materials need no preparation: the build creates the decal version of each material automatically.
-- For decals made from your own images, the **Decal** preset in the [[Material Editor|Custom-Materials]] sets suitable
+- For decals made from your own images, the **Decal** preset in the [Material Editor](Custom-Materials) sets suitable
   options.

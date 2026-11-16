@@ -43,10 +43,10 @@ collision. **View > Show Compiled Collision** shows the collision of your last b
 | `ground_lighting` | Lights the model from the ground with a flat colour |
 | `iw8r_material` | Replaces every material of the model |
 | `iw8r_mat:<material>` | Replaces one material of the model |
-| `iw8r_spin`, `iw8r_bob` | Make the model spin or bob (see [[Triggers and Behaviours|Triggers-and-Behaviours]]) |
+| `iw8r_spin`, `iw8r_bob` | Make the model spin or bob (see [Triggers and Behaviours](Triggers-and-Behaviours)) |
 | `iw8r_anim` | Plays one of the game's animations on a `script_model` |
 
-See [[Entity Keys|Entity-Keys]] for the complete list.
+See [Entity Keys](Entity-Keys) for the complete list.
 
 ## Changing a model's materials
 

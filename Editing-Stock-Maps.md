@@ -57,7 +57,7 @@ The **Stock Map** panel in the side bar edits the map's look while you watch:
 ![Editing the sun of a stock map](images/stock_panel_sun_red.png)
 
 The same changes are available from **File > Stock Map > Relight Stock Map Sun**, **Relight Stock Map Sky** and
-**Relight Stock Map (Fog / Vision)**, and through worldspawn keys (see [[Entity Keys|Entity-Keys]]).
+**Relight Stock Map (Fog / Vision)**, and through worldspawn keys (see [Entity Keys](Entity-Keys)).
 
 ## Rebuilding and installing
 
@@ -65,7 +65,7 @@ The same changes are available from **File > Stock Map > Relight Stock Map Sun**
    checked with the game's own loaders. The Console shows the result.
 2. Close the game.
 3. **File > Stock Map > Install Edited Stock Map Into Game** shows the files it will replace and installs the edited
-   map. The original files are kept in a backup folder (see [[Files and Folders|Files-and-Folders]]).
+   map. The original files are kept in a backup folder (see [Files and Folders](Files-and-Folders)).
 4. Start the game and play the map as usual.
 
 **File > Stock Map > Restore Stock Map In Game** removes the edit and puts the original files back.

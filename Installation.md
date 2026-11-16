@@ -22,10 +22,10 @@ writes the maps you build into that game's folders.
 1. Download `IW8Radiant-Setup-<version>.exe`.
 2. Run it. It installs for your user account and does not need administrator rights.
 3. Choose whether to create a desktop shortcut, and finish the setup.
-4. Start IW8 Radiant from the Start menu. The [[First-Run Setup|First-Run-Setup]] opens on the first start.
+4. Start IW8 Radiant from the Start menu. The [First-Run Setup](First-Run-Setup) opens on the first start.
 
 Updating works the same way: run the installer of the new version. Your settings and caches are kept. Uninstalling
-also keeps them, in case you install again later; see [[Files and Folders|Files-and-Folders]] if you want to remove
+also keeps them, in case you install again later; see [Files and Folders](Files-and-Folders) if you want to remove
 them as well.
 
 ## Installing from a zip file
@@ -36,7 +36,7 @@ If you have the zip package instead of the installer, extract it to a folder of 
 
 ## Building it yourself
 
-You can also build IW8 Radiant from its source code. See [[Building from Source|Building-from-Source]].
+You can also build IW8 Radiant from its source code. See [Building from Source](Building-from-Source).
 
 ## Disk space for the asset cache
 
@@ -51,4 +51,4 @@ You can start it at any time from **Tools > Build Full Menu Cache**.
 
 ## What's next
 
-Continue with the [[First-Run Setup|First-Run-Setup]].
+Continue with the [First-Run Setup](First-Run-Setup).

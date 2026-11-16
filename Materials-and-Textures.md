@@ -2,7 +2,7 @@
 
 A material defines how a surface looks: its colour image, its normal and gloss images, and how it reacts to light.
 IW8 Radiant gives you access to every material of the game, and lets you create your own (see
-[[Custom Materials|Custom-Materials]]).
+[Custom Materials](Custom-Materials)).
 
 ## Browsing materials
 

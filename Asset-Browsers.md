@@ -16,7 +16,7 @@ Thumbnails and details come from a menu cache that IW8 Radiant builds once on yo
 
 Every material of the game as a thumbnail grid. Filter by type and kit, apply a material to the selection, apply it
 to selected faces, replace it throughout the map, or open its information. See
-[[Materials and Textures|Materials-and-Textures]].
+[Materials and Textures](Materials-and-Textures).
 
 ![The Materials browser](images/panel_materials.png)
 
@@ -57,7 +57,7 @@ The game's images as a thumbnail grid with a type filter, their format and size.
 ## Spawns
 
 The spawn points of your map grouped by game mode. **Add one here** places a spawn of the selected kind, and
-**Select all** selects every spawn of that kind. See [[Spawns and Game Modes|Spawns-and-Game-Modes]].
+**Select all** selects every spawn of that kind. See [Spawns and Game Modes](Spawns-and-Game-Modes).
 
 ![The Spawns panel](images/panel_iw8_spawns.png)
 
@@ -71,7 +71,7 @@ or select the objects a step touched.
 ## Map Check
 
 The findings of **Check Map** grouped by kind, with **Fix** for the problems that can be fixed automatically and
-**Go to** to jump to the object. See [[Compiling and Deploying|Compiling-and-Deploying]].
+**Go to** to jump to the object. See [Compiling and Deploying](Compiling-and-Deploying).
 
 ![The Map Check panel](images/panel_map_check.png)
 

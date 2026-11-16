@@ -27,7 +27,7 @@ receive. **View > Customize Toolbar** lets you choose and order the buttons.
 The narrow strip of icons on the left opens panels in the side section next to the views. Click an icon to open its
 panel and click it again to close it. One panel is open at a time, and the side section keeps the width you give it.
 
-The first group of icons opens the [[Asset Browsers|Asset-Browsers]]: Materials, Models, Prefabs, Effects, Sounds,
+The first group of icons opens the [Asset Browsers](Asset-Browsers): Materials, Models, Prefabs, Effects, Sounds,
 Images and Spawns, as well as the Undo History and the Map Check panel.
 
 The second group brings a tab of the bottom panel to the front. Clicking the icon of the tab that is already in front
@@ -51,7 +51,7 @@ folds the bottom panel away.
 ### The inspectors
 
 - **Entity**: the keys of the selected entity, with help for each key. See [[Entities]].
-- **Surface**: texture alignment for the selected faces. See [[Materials and Textures|Materials-and-Textures]].
+- **Surface**: texture alignment for the selected faces. See [Materials and Textures](Materials-and-Textures).
 - **Layers**: show, hide and lock groups of objects.
 - **Outliner**: every entity of the map by class, with a filter and map statistics.
 - **Links**: the connections between entities. See [[Entities]].

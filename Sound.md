@@ -49,4 +49,4 @@ for example `hall`. The zone's reverb and ambience apply while a player is insid
 ## Footsteps and impacts
 
 Footstep sounds and bullet impacts depend on the surface type of each material. Stock materials have their surface
-type already; set it for your own materials in the [[Material Editor|Custom-Materials]].
+type already; set it for your own materials in the [Material Editor](Custom-Materials).

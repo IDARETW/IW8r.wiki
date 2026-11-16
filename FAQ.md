@@ -13,7 +13,7 @@ not have to be running while you edit or build.
 ### Can the stock game load my maps?
 
 No. The stock executable cannot load custom maps. To play your maps, start the game with a client that supports
-custom maps. See [[First-Run Setup|First-Run-Setup]].
+custom maps. See [First-Run Setup](First-Run-Setup).
 
 ### Can I open maps from other Radiant editors?
 
@@ -24,7 +24,7 @@ open. Entity classes, materials and models must exist in this game; **Tools > Ch
 
 Yes. Open them with **File > Open IW8 Stock Map**, change them, rebuild them and install them into the game. The
 original files are kept, and **Restore Stock Map In Game** puts them back. See
-[[Editing Stock Maps|Editing-Stock-Maps]].
+[Editing Stock Maps](Editing-Stock-Maps).
 
 ### Can I make a Warzone map?
 
@@ -35,27 +35,27 @@ maps can be edited. See [[Warzone]].
 
 No. Doors, lifts, teleporters, jump pads, damage zones, spinning and bobbing objects, audio zones and many other
 behaviours are set with entity keys. You can add your own script for anything else. See
-[[Triggers and Behaviours|Triggers-and-Behaviours]] and [[Scripting]].
+[Triggers and Behaviours](Triggers-and-Behaviours) and [[Scripting]].
 
 ### Can I use my own textures, models and sounds?
 
 Yes. Create materials from your own images, import models in OBJ, glTF or GLB format, and use your own sounds. They are built
-into your map. See [[Custom Materials|Custom-Materials]], [[Models]] and [[Sound]].
+into your map. See [Custom Materials](Custom-Materials), [[Models]] and [[Sound]].
 
 ### How do I share a map?
 
 Use **File > Export > Export Map Package** to save the map with everything it needs as a zip file. Other mappers open
 it with **File > Import Map Package**. To share the built map with players, share its deployed folder from the game's
-custom map folder; see [[Files and Folders|Files-and-Folders]].
+custom map folder; see [Files and Folders](Files-and-Folders).
 
 ### Can I use the editor from another computer?
 
-Yes, with the web interface. See [[Web Interface|Web-Interface]].
+Yes, with the web interface. See [Web Interface](Web-Interface).
 
 ### Where are my settings stored?
 
 In `IW8Radiant.ini`, next to the editor. Other data is kept in `%LOCALAPPDATA%\IW8 Radiant\IW8 Radiant`. See
-[[Files and Folders|Files-and-Folders]].
+[Files and Folders](Files-and-Folders).
 
 ### The editor uses a lot of disk space. What can I delete?
 

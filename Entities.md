@@ -7,7 +7,7 @@ values.
 ## Placing entities
 
 - Most entities are placed from a browser or a menu: models, prefabs, effects, sounds and spawns from the
-  [[Asset Browsers|Asset-Browsers]], triggers and objectives from the **Primitives** menu.
+  [Asset Browsers](Asset-Browsers), triggers and objectives from the **Primitives** menu.
 - To place any other class, right-click in a 2D view and choose **Create entity here**, then pick the class.
 - Brush entities, such as triggers and moving brushes, are made from selected brushes.
 
@@ -27,7 +27,7 @@ Select an entity and press **N** (or open the **Entity** panel) to see its keys.
 
 Every change is a single undo step. Unknown keys are kept exactly as written.
 
-**Help > Entity Class Reference** describes every entity class with its keys, and [[Entity Keys|Entity-Keys]] lists
+**Help > Entity Class Reference** describes every entity class with its keys, and [Entity Keys](Entity-Keys) lists
 the keys that IW8 Radiant adds.
 
 ## Connecting entities
@@ -62,6 +62,6 @@ entities at once, or to replace one model with another throughout the map.
 
 **Tools > Check Map** checks every entity against its class definition and reports missing required keys, invalid
 values, links to entities that do not exist, spawns inside walls and more. The **Map Doctor** can fix many of these
-problems for you. See [[Compiling and Deploying|Compiling-and-Deploying]].
+problems for you. See [Compiling and Deploying](Compiling-and-Deploying).
 
 ![Check Map and Map Doctor](images/check_map.png)

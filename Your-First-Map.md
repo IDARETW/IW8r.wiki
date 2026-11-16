@@ -72,6 +72,6 @@ In the game, check that:
 ## Where to go from here
 
 - Start a new map with **File > New Map** and build a room with [[Brushes]].
-- Learn the editor's layout in the [[Interface Overview|Interface-Overview]].
-- Add players and objectives with [[Spawns and Game Modes|Spawns-and-Game-Modes]].
-- Make the map look its best with [[Lighting]] and [[Sky, Fog and Atmosphere|Sky-Fog-and-Atmosphere]].
+- Learn the editor's layout in the [Interface Overview](Interface-Overview).
+- Add players and objectives with [Spawns and Game Modes](Spawns-and-Game-Modes).
+- Make the map look its best with [[Lighting]] and [Sky, Fog and Atmosphere](Sky-Fog-and-Atmosphere).

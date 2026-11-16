@@ -110,6 +110,6 @@ Select two points and choose **Tools > Create Rope** to hang a rope between them
 
 - **Tools > Leak Check** shows the path to a hole in the map's outer shell.
 - **Tools > Check Map** lists brushes with problems, along with other issues. See
-  [[Compiling and Deploying|Compiling-and-Deploying]].
+  [Compiling and Deploying](Compiling-and-Deploying).
 - **View > Camera Mode > Contents** colours brushes by type: structural grey, detail green, non-colliding blue,
   weapon clip yellow, brush entities purple and patches teal.

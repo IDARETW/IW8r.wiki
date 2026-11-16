@@ -87,7 +87,7 @@ Every build also creates a light grid, which lights players, weapons and models 
 ## Materials that glow
 
 Emissive materials, such as screens, lamps and signs, glow on top of the lighting. You can make your own with the
-**Emissive** preset of the [[Material Editor|Custom-Materials]].
+**Emissive** preset of the [Material Editor](Custom-Materials).
 
 ## Occlusion
 
@@ -97,5 +97,5 @@ structural brushes hide anything; build thick walls from simple box brushes, and
 
 ## See also
 
-- [[Sky, Fog and Atmosphere|Sky-Fog-and-Atmosphere]] for the sun, sky, fog and colour grading.
-- [[Custom Shaders|Custom-Shaders]] for giving your map a completely different look.
+- [Sky, Fog and Atmosphere](Sky-Fog-and-Atmosphere) for the sun, sky, fog and colour grading.
+- [Custom Shaders](Custom-Shaders) for giving your map a completely different look.

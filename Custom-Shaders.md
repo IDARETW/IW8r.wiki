@@ -69,7 +69,7 @@ float3 iw8rFilter(float3 colour)
 
 A shader can also provide `iw8rFilterScreen(float3 colour, float2 pixel, float viewDepth, float pixelSize)` to add ink
 lines on a stock map. Open the stock map, choose the shader in the Shader Editor, and use **Rebuild Stock Zone** and
-**Install Edited Stock Map Into Game** as for any stock map edit (see [[Editing Stock Maps|Editing-Stock-Maps]]). The
+**Install Edited Stock Map Into Game** as for any stock map edit (see [Editing Stock Maps](Editing-Stock-Maps)). The
 filter does not reach characters, weapons or effects. Thermal sights look wrong on a map with ink lines.
 
 ## Weapons and hands

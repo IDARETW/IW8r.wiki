@@ -115,5 +115,5 @@ Press **Alt+M** and drag in a 2D view to measure a distance. The length and the 
 ## Custom shortcuts
 
 **Edit > Hotkey Presets** switches between the IW8 Radiant defaults, the stock CoD Radiant layout and the
-iw3xo-radiant layout. **Edit > Keyboard Shortcuts** changes individual keys. See [[Keyboard Shortcuts|Keyboard-Shortcuts]]
+iw3xo-radiant layout. **Edit > Keyboard Shortcuts** changes individual keys. See [Keyboard Shortcuts](Keyboard-Shortcuts)
 for the defaults.

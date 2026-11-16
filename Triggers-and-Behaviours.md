@@ -77,7 +77,7 @@ collision and materials into your map. **Tools > Check Map** lists objects that 
 
 **View > Behaviour Preview** moves spinning and bobbing models, lifts and doors in the editor, so you can check their
 motion before you build. In the walkthrough preview (**P**), doors open with the Use key (**F**), lifts carry you, and
-teleporters and jump pads work as they will in the game. See [[Previewing Your Map|Previewing-Your-Map]].
+teleporters and jump pads work as they will in the game. See [Previewing Your Map](Previewing-Your-Map).
 
 ## Damage on effects
 

@@ -6,7 +6,7 @@ Press **F5** to build your map, install it, start the game, host a private match
 closed, IW8 Radiant does everything for you:
 
 1. It builds and deploys the map.
-2. It picks the game executable: the **Launch exe** from the [[First-Run Setup|First-Run-Setup]], or a client in the
+2. It picks the game executable: the **Launch exe** from the [First-Run Setup](First-Run-Setup), or a client in the
    game folder that supports custom maps.
 3. If the game client needs its local online services, it checks that they are running and starts them if needed.
 4. It starts the game, selects Multiplayer, hosts a private match, selects your map and the game mode, and starts the
@@ -37,7 +37,7 @@ The F5 options are in **Edit > Preferences**:
 - **Compile > Load Map in Game** (**Ctrl+F8**) loads the deployed map from a lobby you host.
 - **Live Link > Quick match** starts a private match on your map with bots, in a mode you choose.
 
-See [[Live Link|Live-Link]].
+See [Live Link](Live-Link).
 
 ## Loading a map by hand
 

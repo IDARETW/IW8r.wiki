@@ -55,7 +55,7 @@ Place vehicle spawn entities: `script_struct_mp_atv`, `script_struct_mp_tacrover
 
 ## Editing stock Warzone maps
 
-The stock Warzone maps open and rebuild like any other stock map (see [[Editing Stock Maps|Editing-Stock-Maps]]). In
+The stock Warzone maps open and rebuild like any other stock map (see [Editing Stock Maps](Editing-Stock-Maps)). In
 addition:
 
 - **File > Stock Map > Edit Loot Points** turns the map's loot points into entities you can move, copy and delete.

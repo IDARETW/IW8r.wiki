@@ -1,6 +1,6 @@
 # Scripting
 
-Many behaviours need no script at all (see [[Triggers and Behaviours|Triggers-and-Behaviours]]). For everything else,
+Many behaviours need no script at all (see [Triggers and Behaviours](Triggers-and-Behaviours)). For everything else,
 your map can have its own script, written in the game's scripting language, GSC.
 
 ## Creating a script
