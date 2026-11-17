@@ -28,6 +28,7 @@
 - [[Effects]]
 - [[Sound]]
 - [Custom Shaders](Custom-Shaders)
+- [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) (branch preview)
 
 **Building and testing**
 - [Previewing Your Map](Previewing-Your-Map)
@@ -50,3 +51,4 @@
 - [[FAQ]]
 - [Known Limitations](Known-Limitations)
 - [Building from Source](Building-from-Source)
+- [Development History](Development-History)

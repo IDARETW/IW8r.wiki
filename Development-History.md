@@ -1,0 +1,24 @@
+# Development History
+
+Each source commit receives a corresponding wiki update. User-facing changes update the relevant guide pages;
+internal changes record their impact and validation here. Branch-only work is labelled until it is merged.
+
+## Live Techsets branch
+
+The following commits belong to `codex/live-techset-editor`, in [PR #1](https://github.com/IDARETW/IW8r/pull/1),
+and are not yet merged into `main`. They are covered by [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs).
+These entries backfill the wiki coverage of the initial implementation and UI revision.
+
+| Source commit | Change covered |
+|---|---|
+| [461215d0](https://github.com/IDARETW/IW8r/commit/461215d0) | Exact techset documents and typed shader graph generation |
+| [98f009d0](https://github.com/IDARETW/IW8r/commit/98f009d0) | Game Lighting previews and isolated GPU overrides |
+| [2dfa90ec](https://github.com/IDARETW/IW8r/commit/2dfa90ec) | Preview-interface validation and consistent depth coverage |
+| [b5f1c24d](https://github.com/IDARETW/IW8r/commit/b5f1c24d) | Qt graph authoring and reusable subgraphs |
+| [57851a52](https://github.com/IDARETW/IW8r/commit/57851a52) | Workspace, HLSL editing, and stock import integration |
+| [24e5301e](https://github.com/IDARETW/IW8r/commit/24e5301e) | Selected map geometry and stock surface previews |
+| [52bb06ff](https://github.com/IDARETW/IW8r/commit/52bb06ff) | Large docked workspace, searchable model selector, typed node properties, and UI fixes |
+| [953b73fd](https://github.com/IDARETW/IW8r/commit/953b73fd8628fd9a2ccd77a3cfe9d3d1371dd3d0) | Repository instructions require wiki synchronization for every source commit; documentation-only, no executable change |
+
+The feature guide and PR record the latest validation results and fixture skips. Documentation-only commits do
+not require recompilation; check the changed pages, links, and published wiki revision instead.

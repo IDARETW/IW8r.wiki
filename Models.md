@@ -19,6 +19,13 @@ A placed model is a `misc_model` entity (a static prop) or a `script_model` enti
 
 ![Stock models, a shape model and custom crates in the camera](images/models_camera.png)
 
+## Models in the Techsets workspace (branch preview)
+
+On `codex/live-techset-editor`, **Techsets > Browse models** opens a dedicated selector with search, category, kit,
+stock/project and usage filters above a large thumbnail grid. Double-click or choose **Use model** to load a model
+into the Game Lighting shader preview. This does not place it in the map. See
+[Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs).
+
 ## Importing your own models
 
 **File > Import Model** imports an OBJ, glTF or GLB file. The model is copied into your map's folder so it travels with

@@ -14,6 +14,19 @@ layouts, and **Edit > Keyboard Shortcuts** changes individual keys.
 | Save | Ctrl+S |
 | Save As | Ctrl+Shift+S |
 
+## Techsets workspace (branch preview)
+
+These shortcuts apply while the `codex/live-techset-editor` workspace has focus. See
+[Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs).
+
+| Command | Shortcut |
+|---|---|
+| Save techset document | Ctrl+S |
+| Compile techset preview | Ctrl+Enter |
+| HLSL interface completion | Ctrl+Space |
+| Search for a node in the graph | Tab |
+| Frame the asset preview while it has focus | F |
+
 ## Edit
 
 | Command | Shortcut |

@@ -69,6 +69,17 @@ This builds the installer with Inno Setup. `tools\package_release.ps1` builds a 
 | `tools` | Build, test and packaging scripts |
 | `third_party` | Libraries |
 
+## Updating documentation with commits
+
+Every source commit needs a corresponding wiki update. Update the affected workflow, UI, setup or limitation
+pages and add the source commit to [Development History](Development-History). For internal-only changes, record
+the impact and validation there. Label unmerged features with their branch and PR. Keep `docs/USER_GUIDE.md` in sync.
+
+The wiki is a separate Git repository at `https://github.com/IDARETW/IW8r.wiki.git`. Fetch its current state, prepare
+the documentation alongside the source change, publish the wiki update after the source commit exists, and verify
+the remote revision. Keep a local wiki checkout under ignored workspace output. The source repository records
+this requirement in `AGENTS.md`.
+
 ## License
 
 IW8 Radiant is released under the GNU General Public License v3.0. The libraries and tools it includes are listed with
