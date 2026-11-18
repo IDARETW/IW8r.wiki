@@ -3,6 +3,12 @@
 Each source commit receives a corresponding wiki update. User-facing changes update the relevant guide pages;
 internal changes record their impact and validation here. Branch-only work is labelled until it is merged.
 
+## main
+
+| Source commit | Change covered |
+|---|---|
+| [1ad4b3bb](https://github.com/IDARETW/IW8r/commit/1ad4b3bbc1aad6f1e478fecb1a9e18685c45e525) | The build and Check Map warn when the haze hides most of the sky, which turns the sky grey in the game. Covered by [Sky, Fog and Atmosphere](Sky-Fog-and-Atmosphere) and [Troubleshooting](Troubleshooting). Validated with core tests (184,592 checks), the interface tests (1,397 checks) and the start-up check. |
+
 ## Live Techsets branch
 
 The following commits belong to `codex/live-techset-editor`, in [PR #1](https://github.com/IDARETW/IW8r/pull/1),

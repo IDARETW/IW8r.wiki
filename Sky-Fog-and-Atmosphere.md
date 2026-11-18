@@ -43,6 +43,24 @@ of 1 uses the preset as designed, 0.5 makes it half as thick, and 2 twice as thi
 
 Give a light the key `iw8r_volumetric 1` to make it glow in the haze.
 
+### How far the haze reaches into the sky
+
+The haze also covers the lower part of the sky. Two vision settings, as angles measured from straight up, set how far:
+
+| Setting | Meaning |
+|---|---|
+| `fogSkyMinAngle` | Above this angle the sky is clear |
+| `fogSkyMaxAngle` | Below this angle only the haze shows |
+
+Between the two, the sky fades into the haze. The haze presets use values such as 30 and 82, which keep the upper
+sky clear and hide the horizon. Small values let the haze cover most of the sky, so the sky looks like a flat sheet of
+the haze colour in the game. When less than a fifth of the sky shows through 30 degrees above the horizon, the build
+and **Tools > Check Map** warn about it.
+
+To change the values, open **Compile > Vision Editor**, or add them to the worldspawn key `iw8r_vision`, for example
+`fogSkyMinAngle=36; fogSkyMaxAngle=84`. Remove them to use the preset's values. **View > Game Lighting** shows the
+result in the camera.
+
 ### Exponential fog
 
 The same dialog also offers simple exponential fog with a start distance, a halfway distance and a colour.

@@ -64,6 +64,11 @@ shows the spawns of each mode. See [Spawns and Game Modes](Spawns-and-Game-Modes
 Restore the map with **File > Stock Map > Restore Stock Map In Game**, then install it again with **Install Edited
 Stock Map Into Game**. Never copy, rename or delete the zone files in the game folder by hand.
 
+**The sky is grey in the game.**
+The haze covers the sky. Raise `fogSkyMinAngle` and `fogSkyMaxAngle` in **Compile > Vision Editor**, or remove them
+to use the haze preset's values; see [Sky, Fog and Atmosphere](Sky-Fog-and-Atmosphere). The build and
+**Tools > Check Map** warn when the haze hides most of the sky.
+
 **The lighting in the game differs from the editor.**
 Compare with **View > Game Lighting**, which draws the map the way the game does. If the map uses baked lighting,
 rebuild it after changing lights. See [[Lighting]].
