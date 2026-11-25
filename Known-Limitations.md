@@ -91,5 +91,10 @@ The camera is close to the game's look but not identical:
 - **View > Game Lighting** is the closest match to the game. Screen-space reflections, the shadows of local lights
   and some of the game's material details are not drawn yet.
 - Additive and multiply blending are not shown in the camera.
+- On stock maps, grass and small plants do not fade out with distance as they do in the game, so a field of grass
+  looks denser and darker than in the game.
+- Glass on some stock models and world surfaces is drawn solid.
+- The game's volumetric haze is off by default (**View > Game Lighting Options**): with it on, the sky comes out too
+  dark. Without it, distant trees and deep shadows are a little crisper and darker than in the game.
 - The material preview has no shadows, reflections, fog or colour grading.
 - Very large Warzone maps load their detailed world only around the camera, and use a lot of memory.

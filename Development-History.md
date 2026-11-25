@@ -10,6 +10,15 @@ internal changes record their impact and validation here. Branch-only work is la
 | [2d91e189](https://github.com/IDARETW/IW8r/commit/2d91e18972ac9d7cb6e5498828627451c9126948) | Stock maps in the editor: model surfaces the game never draws (such as the hidden surface on Shipment's small dumpsters) are no longer shown as white patches, and stock surfaces whose names only contain a tool word (sky-blue fences and window bars, clipboards) now show their textures. Brushes of your own maps that use such stock materials are now built instead of being left out as tool faces. Validated with editor renders of the Shipment dumpsters, core tests (184,593 checks), the interface tests (1,396 checks) and the start-up check. |
 | [1ad4b3bb](https://github.com/IDARETW/IW8r/commit/1ad4b3bbc1aad6f1e478fecb1a9e18685c45e525) | The build and Check Map warn when the haze hides most of the sky, which turns the sky grey in the game. Covered by [Sky, Fog and Atmosphere](Sky-Fog-and-Atmosphere) and [Troubleshooting](Troubleshooting). Validated with core tests (184,592 checks), the interface tests (1,397 checks) and the start-up check. |
 
+## Stock map fixup branch
+
+The following commit is on the branch `fixup/stock-map-look`, which is based on the Live Techsets branch below. It
+is not yet merged into `main`.
+
+| Source commit | Change covered |
+|---|---|
+| [5c293c4f](https://github.com/IDARETW/IW8r/commit/5c293c4f) | A general pass over how stock maps look and behave in the editor. Plants that bend around the player (Speedball's arena grass, Rust's palms) no longer draw red. Trees and grass keep their soft edges in Game Lighting, which makes them lighter and closer to the game. Grime and stencil decals on models are blended, not cut off. Spline-shaped pieces such as fences, railings and beams show all their material layers and vertex colours. Surfaces whose names only contain a tool word (skylines, sky-blue fences, clipboards, water tanks) are treated as ordinary surfaces in the camera, the lightmap bake, the decal tool and Play. Lawns are solid in Play on a stock map. A stock prop turned into a model keeps the distance up to which the game draws it. Stock prefab pictures show tilted props tilted. Covered by [Editing Stock Maps](Editing-Stock-Maps) and [Known Limitations](Known-Limitations). Validated with editor renders of Speedball, Shipment and Rust, a comparison with an in-game Speedball screenshot (tree foliage within 0.1 stops, the frame's quartiles and median within 0.2 stops), core tests (184,617 checks), shader GPU tests (168 checks), the interface tests (1,397 checks) and the start-up check. |
+
 ## Live Techsets branch
 
 The following commits belong to `codex/live-techset-editor`, in [PR #1](https://github.com/IDARETW/IW8r/pull/1),

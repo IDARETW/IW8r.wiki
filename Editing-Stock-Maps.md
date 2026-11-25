@@ -39,6 +39,9 @@ Draw a brush around the props, select it and choose **File > Stock Map > Hide St
 disappear from the view and from the rebuilt map. **Show All Stock Props** brings them back. The helper brush is not
 built into the map; delete it when you are done.
 
+A single prop can also be turned into an editable model: it keeps its place, its size and the distance up to which
+the game draws it.
+
 ### Removing world geometry
 
 Draw a brush around walls or floors and make it an `iw8r_remove_world` entity. The world geometry inside it disappears
