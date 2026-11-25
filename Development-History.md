@@ -26,6 +26,8 @@ These entries backfill the wiki coverage of the initial implementation and UI re
 | [24e5301e](https://github.com/IDARETW/IW8r/commit/24e5301e) | Selected map geometry and stock surface previews |
 | [52bb06ff](https://github.com/IDARETW/IW8r/commit/52bb06ff) | Large docked workspace, searchable model selector, typed node properties, and UI fixes |
 | [953b73fd](https://github.com/IDARETW/IW8r/commit/953b73fd8628fd9a2ccd77a3cfe9d3d1371dd3d0) | Repository instructions require wiki synchronization for every source commit; documentation-only, no executable change |
+| [c1060286](https://github.com/IDARETW/IW8r/commit/c1060286) | Merge of `main` into the branch: it now includes the grey-sky warning and the hidden stock model surfaces fix, with no conflicts. Validated on the merged code: core tests (184,599 checks), shader GPU tests (168 checks), the interface tests (1,397 checks) and the start-up check, all without failures |
+| [09e85678](https://github.com/IDARETW/IW8r/commit/09e85678) | The third-party list records that the editor uses JSON for Modern C++ for technique set documents; documentation-only, no executable change |
 
-The feature guide and PR record the latest validation results and fixture skips. Documentation-only commits do
+The branch is up to date with `main` as of `09e85678` and passes every test suite. The feature guide and PR record the latest validation results and fixture skips. Documentation-only commits do
 not require recompilation; check the changed pages, links, and published wiki revision instead.
