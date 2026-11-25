@@ -1,7 +1,7 @@
 # Live Techsets and Shader Graphs
 
-This workspace is available on [`codex/live-techset-editor`](https://github.com/IDARETW/IW8r/tree/codex/live-techset-editor),
-in [PR #1](https://github.com/IDARETW/IW8r/pull/1). It has not been merged into `main`.
+This workspace is part of `main` since 2026-11-25, when [PR #1](https://github.com/IDARETW/IW8r/pull/1) merged the
+branch `codex/live-techset-editor`.
 This guide describes the UI revision in [`52bb06ff`](https://github.com/IDARETW/IW8r/commit/52bb06ff0eaeb0db701f46338e93a1f063d760d2).
 
 Techsets combines technique-set documents, vertex/pixel HLSL, shader graphs, diagnostics, and a GPU asset preview.

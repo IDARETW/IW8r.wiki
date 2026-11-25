@@ -12,17 +12,18 @@ internal changes record their impact and validation here. Branch-only work is la
 
 ## Stock map fixup branch
 
-The following commit is on the branch `fixup/stock-map-look`, which is based on the Live Techsets branch below. It
-is not yet merged into `main`.
+The following commits are on the branch `fixup/stock-map-look`, in [PR #2](https://github.com/IDARETW/IW8r/pull/2).
+The branch is based on `main` and is not yet merged.
 
 | Source commit | Change covered |
 |---|---|
 | [5c293c4f](https://github.com/IDARETW/IW8r/commit/5c293c4f) | A general pass over how stock maps look and behave in the editor. Plants that bend around the player (Speedball's arena grass, Rust's palms) no longer draw red. Trees and grass keep their soft edges in Game Lighting, which makes them lighter and closer to the game. Grime and stencil decals on models are blended, not cut off. Spline-shaped pieces such as fences, railings and beams show all their material layers and vertex colours. Surfaces whose names only contain a tool word (skylines, sky-blue fences, clipboards, water tanks) are treated as ordinary surfaces in the camera, the lightmap bake, the decal tool and Play. Lawns are solid in Play on a stock map. A stock prop turned into a model keeps the distance up to which the game draws it. Stock prefab pictures show tilted props tilted. Covered by [Editing Stock Maps](Editing-Stock-Maps) and [Known Limitations](Known-Limitations). Validated with editor renders of Speedball, Shipment and Rust, a comparison with an in-game Speedball screenshot (tree foliage within 0.1 stops, the frame's quartiles and median within 0.2 stops), core tests (184,617 checks), shader GPU tests (168 checks), the interface tests (1,397 checks) and the start-up check. |
+| [e013c853](https://github.com/IDARETW/IW8r/commit/e013c853) | Restores the Windows line endings of the user guide and one source file, which the commit above had rewritten; no change to their content and no executable change |
 
 ## Live Techsets branch
 
-The following commits belong to `codex/live-techset-editor`, in [PR #1](https://github.com/IDARETW/IW8r/pull/1),
-and are not yet merged into `main`. They are covered by [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs).
+The following commits belong to `codex/live-techset-editor`. [PR #1](https://github.com/IDARETW/IW8r/pull/1) merged
+them into `main` on 2026-11-25 (merge commit [7e70147d](https://github.com/IDARETW/IW8r/commit/7e70147d)). They are covered by [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs).
 These entries backfill the wiki coverage of the initial implementation and UI revision.
 
 | Source commit | Change covered |
@@ -38,5 +39,5 @@ These entries backfill the wiki coverage of the initial implementation and UI re
 | [c1060286](https://github.com/IDARETW/IW8r/commit/c1060286) | Merge of `main` into the branch: it now includes the grey-sky warning and the hidden stock model surfaces fix, with no conflicts. Validated on the merged code: core tests (184,599 checks), shader GPU tests (168 checks), the interface tests (1,397 checks) and the start-up check, all without failures |
 | [09e85678](https://github.com/IDARETW/IW8r/commit/09e85678) | The third-party list records that the editor uses JSON for Modern C++ for technique set documents; documentation-only, no executable change |
 
-The branch is up to date with `main` as of `09e85678` and passes every test suite. The feature guide and PR record the latest validation results and fixture skips. Documentation-only commits do
+The branch was merged at `09e85678`, where it passed every test suite. The feature guide and PR record the latest validation results and fixture skips. Documentation-only commits do
 not require recompilation; check the changed pages, links, and published wiki revision instead.

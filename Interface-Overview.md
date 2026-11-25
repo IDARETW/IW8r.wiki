@@ -35,9 +35,9 @@ folds the bottom panel away.
 
 ![The side bar with the Materials browser open](images/side_panel.png)
 
-### Techsets workspace (branch preview)
+### Techsets workspace
 
-On `codex/live-techset-editor`, a **Techsets** icon follows Materials. It opens a large workspace docked in the main
+A **Techsets** icon follows Materials. It opens a large workspace docked in the main
 content area, with authoring views on the left and a Game Lighting preview on the right. **Back to map** restores
 the previous layout. **Browse models** opens a selector with search, filters and a large thumbnail grid. See
 [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) for the branch/PR status and full workflow.
@@ -66,7 +66,7 @@ the previous layout. **Browse models** opens a selector with search, filters and
 ## Arranging the window
 
 The map panels can be dragged to another place, docked as tabs, or floated as separate windows, and shown or
-hidden from the **View** menu. The branch-preview Techsets workspace stays docked in the main content area and
+hidden from the **View** menu. The Techsets workspace stays docked in the main content area and
 provides **Back to map** to restore the map layout.
 
 - **View > Reset Panel Layout** restores the default layout.

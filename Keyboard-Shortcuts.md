@@ -14,9 +14,9 @@ layouts, and **Edit > Keyboard Shortcuts** changes individual keys.
 | Save | Ctrl+S |
 | Save As | Ctrl+Shift+S |
 
-## Techsets workspace (branch preview)
+## Techsets workspace
 
-These shortcuts apply while the `codex/live-techset-editor` workspace has focus. See
+These shortcuts apply while the Techsets workspace has focus. See
 [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs).
 
 | Command | Shortcut |

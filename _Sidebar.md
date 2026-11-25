@@ -28,7 +28,7 @@
 - [[Effects]]
 - [[Sound]]
 - [Custom Shaders](Custom-Shaders)
-- [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) (branch preview)
+- [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs)
 
 **Building and testing**
 - [Previewing Your Map](Previewing-Your-Map)

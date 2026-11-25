@@ -76,10 +76,10 @@ may not work, or may look different from the editor.
 
 - Some dialogs are available only in the editor window; they are greyed out in the browser.
 
-## Live Techsets (branch preview)
+## Live Techsets
 
-The [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) workspace is on `codex/live-techset-editor`,
-in unmerged PR #1. It supports editor vertex/pixel preview authoring. Hull/domain stages and unsupported variants
+The [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) workspace was merged into `main` by PR #1.
+It supports editor vertex/pixel preview authoring. Hull/domain stages and unsupported variants
 are preserved for inspection; tessellation, VRS, velocity and incompatible bindings are not silently executed.
 Game export and running-game shader replacement are outside this feature. Imported HLSL is only available when
 source was supplied; bytecode inspection does not reconstruct the original source.
