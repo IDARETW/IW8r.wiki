@@ -17,8 +17,8 @@ a spot light; `angles` or the target sets the direction of a spot. In the Entity
 | `iw8r_shadows` | `1` gives a spot light shadows |
 | `iw8r_falloff` | How quickly the light fades with distance |
 | `iw8r_bulb_radius` | The size of the light source, for softer light |
-| `iw8r_bulb_length` *(branch `feat/full-map-capability-pass`)* | Tube/area light bulb axis half-vector (`x y z`) |
-| `iw8r_dynamic_shadows`, `iw8r_shadow_softness`, `iw8r_shadow_area`, `iw8r_shadow_near_bias`, `iw8r_up` *(branch `feat/full-map-capability-pass`)* | Dynamic shadow enable, shadow penumbra softness/area/near bias, and explicit light up vector |
+| `iw8r_bulb_length` | Tube/area light bulb axis half-vector (`x y z`) |
+| `iw8r_dynamic_shadows`, `iw8r_shadow_softness`, `iw8r_shadow_area`, `iw8r_shadow_near_bias`, `iw8r_up` | Dynamic shadow enable, shadow penumbra softness/area/near bias, and explicit light up vector |
 | `iw8r_volumetric` | `1` makes the light glow in fog and volumetric air |
 
 A spot light with a cone of 150 degrees or more is built as an omni light.
@@ -84,7 +84,7 @@ with a priority and a soft edge. Reflections are captured automatically before e
 
 ## The light grid
 
-Every build also creates a light grid, which lights players, weapons and models as they move through the map. On branch `feat/full-map-capability-pass`, local map lights also contribute to light-grid baking (supporting up to 32 vertical floor levels per column), and the `$outdoor` heightfield is rasterized from actual roof/solid geometry.
+Every build also creates a light grid, which lights players, weapons and models as they move through the map. Local map lights contribute to light-grid baking (supporting up to 32 vertical floor levels per column), and the `$outdoor` heightfield is rasterized from actual roof/solid geometry.
 
 ## Materials that glow
 

@@ -22,7 +22,7 @@ the sliders, or let it spin.
 | **Colour** (required) | The surface colour. Its alpha channel can be a cut-out mask or transparency. |
 | **Normal** | Surface detail that reacts to light. |
 | **Specular** | How strongly the surface reflects; its alpha channel sets the gloss. |
-| **Detail / Mask** *(branch `feat/full-map-capability-pass`)* | Optional detail normal map (`detail`, `detailScale`) and blend/opacity mask (`mask`). |
+| **Detail / Mask** | Optional detail normal map (`detail`, `detailScale`) and blend/opacity mask (`mask`). |
 
 Start with a dark specular image (about 40 to 80 out of 255) and make it brighter only where the surface should shine.
 A bright specular image makes the whole surface reflect its surroundings.
@@ -56,7 +56,7 @@ Pick a preset to set a common look in one step, then adjust the settings:
 | **Decal sort order** | Which decal layer draws on top |
 | **Depth offset** | Lifts a decal off the surface beneath it |
 | **Size** | The default texture size in world units |
-| **UV animation, transmission, emissive colour, water** *(branch `feat/full-map-capability-pass`)* | `uvAnim`, `maskUvAnim`, `transmission`, `emissiveColor`, and `water` (plus upgraded built-in animated reflective `water`). |
+| **UV animation, transmission, emissive colour, water** | `uvAnim`, `maskUvAnim`, `transmission`, `emissiveColor`, and `water` (plus built-in animated reflective `water`). |
 
 The preview is drawn by the editor and is close to, but not identical with, the game: it has no shadows,
 reflections, fog or colour grading.

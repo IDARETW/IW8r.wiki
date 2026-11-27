@@ -7,14 +7,15 @@ internal changes record their impact and validation here. Branch-only work is la
 
 | Source commit | Change covered |
 |---|---|
+| [6837a0eb](https://github.com/IDARETW/IW8r/commit/6837a0ebc5535856819d4b9a70d12dd18e8dbe6c) | Merged `feat/full-map-capability-pass` into `main`: full IW8 Replay 1.20 map capability pass across ZoneTool, compiler, gameplay/prefabs, and viewport (see below). |
 | [89715cae](https://github.com/IDARETW/IW8r/commit/89715caee9a30106c3bcd16b7deb7c15e33abd08) | Merged [PR #2](https://github.com/IDARETW/IW8r/pull/2) (`fixup/stock-map-look`) into `main`: stock map look, foliage, decals, spline models, name matching and placement fixes (see below). |
 | [7e70147d](https://github.com/IDARETW/IW8r/commit/7e70147d65a92bd163aab196917fbf5116c909bd) | Merged [PR #1](https://github.com/IDARETW/IW8r/pull/1) (`codex/live-techset-editor`) into `main`: the [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) workspace (see below). |
 | [2d91e189](https://github.com/IDARETW/IW8r/commit/2d91e18972ac9d7cb6e5498828627451c9126948) | Stock maps in the editor: model surfaces the game never draws (such as the hidden surface on Shipment's small dumpsters) are no longer shown as white patches, and stock surfaces whose names only contain a tool word (sky-blue fences and window bars, clipboards) now show their textures. Brushes of your own maps that use such stock materials are now built instead of being left out as tool faces. Validated with editor renders of the Shipment dumpsters, core tests (184,593 checks), the interface tests (1,396 checks) and the start-up check. |
 | [1ad4b3bb](https://github.com/IDARETW/IW8r/commit/1ad4b3bbc1aad6f1e478fecb1a9e18685c45e525) | The build and Check Map warn when the haze hides most of the sky, which turns the sky grey in the game. Covered by [Sky, Fog and Atmosphere](Sky-Fog-and-Atmosphere) and [Troubleshooting](Troubleshooting). Validated with core tests (184,592 checks), the interface tests (1,397 checks) and the start-up check. |
 
-## Full map capability pass branch (unmerged)
+## Full map capability pass branch
 
-The following commit belongs to branch `feat/full-map-capability-pass` (not yet merged into `main`). Matching ZoneTool changes were also pushed to `IDARETW/x64-zt` branch `iw8radiant/build-extraction` at [d6b2560](https://github.com/IDARETW/x64-zt/commit/d6b25603d7c6c7c694436d93184c3928dcbc4388).
+The following commit belongs to `feat/full-map-capability-pass`, merged into `main` on 2026-11-27 (merge commit [6837a0eb](https://github.com/IDARETW/IW8r/commit/6837a0ebc5535856819d4b9a70d12dd18e8dbe6c)). Matching ZoneTool changes were also pushed to `IDARETW/x64-zt` branch `iw8radiant/build-extraction` at [d6b2560](https://github.com/IDARETW/x64-zt/commit/d6b25603d7c6c7c694436d93184c3928dcbc4388).
 
 | Source commit | Change covered |
 |---|---|

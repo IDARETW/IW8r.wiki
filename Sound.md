@@ -30,7 +30,7 @@ like any stock sound.
 | Loop | Whether the sound loops |
 | 2D | Plays the sound without a position, for music and ambience |
 
-The settings are stored in a small file next to the sound, `<name>.iw8snd.json`. On branch `feat/full-map-capability-pass`, `<name>.iw8snd.json` also supports multi-variant weighted sound pools (`variants`) with per-variant volume/pitch ranges, probabilities, LFE/center percentages, start delays, and secondary aliases.
+The settings are stored in a small file next to the sound, `<name>.iw8snd.json`, which also supports multi-variant weighted sound pools (`variants`) with per-variant volume/pitch ranges, probabilities, LFE/center percentages, start delays, and secondary aliases.
 
 ## Ambience and reverb
 
@@ -38,13 +38,13 @@ These keys work on the worldspawn, for the whole map, and on an audio zone, for 
 
 | Key | Effect | Example |
 |---|---|---|
-| `iw8r_ambient` | A looping 2D background sound (custom sound, or stock alias on `feat/full-map-capability-pass`) | `wind_bed` |
-| `iw8r_ambient_oneshots` | Random one-shot sounds every few seconds: minimum and maximum seconds, then sounds with optional weights (custom or stock on `feat/full-map-capability-pass`) | `6 12 bird_call:3 dog_bark` |
+| `iw8r_ambient` | A looping 2D background sound (custom sound or stock alias) | `wind_bed` |
+| `iw8r_ambient_oneshots` | Random one-shot sounds every few seconds: minimum and maximum seconds, then custom or stock sounds with optional weights | `6 12 bird_call:3 dog_bark` |
 | `iw8r_reverb` | The reverb room type, one of the game's 59 types | `iw8_ext_open_space_med_1` |
 | `iw8r_audio_interior` | `1` uses the game's interior settings, which muffle sounds from outside | `1` |
 
-To create an audio zone, make a `trigger_multiple` from a brush (including non-axial convex brushes on `feat/full-map-capability-pass`) and give it the key `iw8r_audio_zone` with a zone name,
-for example `hall`. The zone's reverb and ambience apply while a player is inside. On `feat/full-map-capability-pass`, `script_origin` entities with `iw8r_audio_blend` or `iw8r_audio_pa_speaker` place zone blend nodes and PA speakers, and Sound Preview auditions overlapping zones and custom sounds live.
+To create an audio zone, make a `trigger_multiple` from a convex brush (axial or slanted) and give it the key `iw8r_audio_zone` with a zone name,
+for example `hall`. The zone's reverb and ambience apply while a player is inside. `script_origin` entities with `iw8r_audio_blend` or `iw8r_audio_pa_speaker` place zone blend nodes and PA speakers, and Sound Preview auditions overlapping zones and custom sounds live.
 
 ## Footsteps and impacts
 

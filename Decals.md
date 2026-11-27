@@ -1,6 +1,6 @@
 # Decals
 
-A decal is a picture projected onto the surfaces inside a box (brushes, and on branch `feat/full-map-capability-pass`, Bezier patches as well): a stain, a painted marking, a scorch mark or a poster.
+A decal is a picture projected onto the surfaces inside a box (brushes and Bezier patches): a stain, a painted marking, a scorch mark or a poster.
 Decals are drawn on top of the surfaces beneath them without changing their geometry.
 
 ## Placing a decal with the decal tool

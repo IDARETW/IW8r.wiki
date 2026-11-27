@@ -50,7 +50,7 @@ climb down. Doors open when you use them, lifts carry you, and teleporters and j
 | **View > Behaviour Preview** | Moving doors, lifts and spinning or bobbing objects |
 | **View > Effect Preview in Camera** | Every effect of the map, playing |
 | **View > LOD Preview** | Stock models at the level of detail their distance selects |
-| **View > Show Exploder Pieces** *(branch `feat/full-map-capability-pass`)* | Toggles visibility of exploder geometry in the camera |
+| **View > Show Exploder Pieces** | Toggles visibility of exploder geometry in the camera |
 | **View > Heat Map** | Light overlap or spawn density in the top view |
 
 ## What the build created
