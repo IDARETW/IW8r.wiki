@@ -35,7 +35,7 @@ placement of a bundle has its own placement id, so that the names inside two pla
 doors placed from the same bundle never open each other.
 
 A bundle made for walls turns to face out of the wall it is placed on, and **File > Prefabs > Rotate Selected Prefab**
-turns a placement by the bundle's rotation step.
+turns a placement by the bundle's rotation step. On branch `feat/full-map-capability-pass`, rotating or scaling a prefab placement also transforms internal `iw8r_hinge`, `iw8r_door` slide vectors, `iw8r_jump` launch vectors, `iw8r_lift`/`iw8r_bob` offsets, `trigger_radius` radius/height, and `fx_origin` damage radii.
 
 ## Parameters
 

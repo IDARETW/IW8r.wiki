@@ -40,7 +40,7 @@ Each drag is one undo step.
 | **Bridge Two Faces** | Creates a brush that spans two selected faces, such as a beam between walls or a ramp between ledges |
 | **Rotate 90**, **Flip** | Turns or mirrors the selection |
 | **Arbitrary Rotation**, **Scale** | Rotates or scales by exact values |
-| **Auto Caulk** | Applies caulk to faces that touch other brushes |
+| **Auto Caulk** | Applies caulk to solid faces hidden behind other solid brushes (on `feat/full-map-capability-pass`, glass and translucent faces are preserved and do not occlude adjacent surfaces) |
 | **Make Detail** (Ctrl+M), **Make Structural** | Sets whether a brush seals the map |
 | **Toggle Non-Colliding** | Makes a brush visible but not solid |
 | **Tool Material** | Applies a tool material (see below) |
@@ -80,10 +80,15 @@ Tool materials are invisible or special materials that control collision and how
 | **nodraw** | Invisible and solid. |
 | **clip** | Invisible; blocks players and bullets. |
 | **player clip** | Invisible; blocks players only. |
-| **weapon clip** | Invisible; blocks bullets only. |
+| **weapon clip** (`clip_weapon`) | Invisible; blocks bullets/shots only. |
+| **clip_missile** *(branch `feat/full-map-capability-pass`)* | Invisible; blocks missiles and projectiles. |
+| **clip_vehicle** *(branch `feat/full-map-capability-pass`)* | Invisible; blocks vehicles. |
+| **clip_ai** *(branch `feat/full-map-capability-pass`)* | Invisible; blocks AI. |
+| **clip_nav / nav_blocker** *(branch `feat/full-map-capability-pass`)* | Invisible; blocks AI navigation mesh generation. |
+| **clip_mantle**, **clip_use**, **clip_playernosight**, **clip_item**, **clip_explosion**, **clip_sound** *(branch `feat/full-map-capability-pass`)* | Specialized IW8 physics content clip filters. |
 | **AI-sight clip** | Invisible; blocks what AI can see. |
 | **ladder** | Invisible and climbable. Combine it with a ladder model. |
-| **water** | A water volume that players walk through. |
+| **water** | A water volume that players walk through (on `feat/full-map-capability-pass`, compiles with translucent animated reflective water shading). |
 | **trigger** | Used for trigger volumes. |
 | **hint**, **skip** | Invisible and not solid; used to guide how the map is split. |
 | **sky** | Draws the sky. Put it on the outside of your map. |

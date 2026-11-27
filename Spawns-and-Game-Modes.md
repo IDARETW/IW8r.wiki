@@ -56,6 +56,7 @@ A mode is listed when the map contains what it needs:
 | Team Deathmatch | Two team spawns and a start spawn for each team |
 | Free-for-all | Two free-for-all spawns |
 | Domination | Domination spawns, both start spawns and the three flags |
+| Hardpoint (`koth`) *(branch `feat/full-map-capability-pass`)* | Hardpoint spawns and Hardpoint zone triggers |
 | Search and Destroy | Attacker and defender spawns, two bomb sites, the bomb and its pickup trigger |
 | Capture the Flag | Spawns, both start spawns, and a flag, trigger and zone for each team |
 

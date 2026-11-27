@@ -23,7 +23,7 @@ used.
 ## Previewing effects
 
 - The Effects browser plays the selected effect in its preview.
-- **View > Effect Preview in Camera** plays every effect of the map in the camera, with each particle's image,
+- **View > Effect Preview in Camera** plays every effect of the map in the camera (including inside prefabs and in Play mode on `feat/full-map-capability-pass`), with each particle's image,
   animation, size, colour, spin and motion. In Game Lighting, smoke and dust are lit by the map's light, and fire and
   sparks add their own light.
 - **Effect Info** (right-click an effect) lists its emitters, materials, models, sounds and child effects, and shows
@@ -43,7 +43,8 @@ For each element you set:
 - blending: normal or additive (for glows);
 - looping or one-shot;
 - size and colour over the particle's life, using curves with 2 to 16 points;
-- velocity, gravity and the number of particles.
+- velocity, gravity and the number of particles;
+- sprite-sheet atlas animation (`atlasRows`, `atlasCols`, `atlasFps`) *(branch `feat/full-map-capability-pass`)*.
 
 Light and model elements are available as well. The editor shows an animated preview as you work. Save the effect
 with the map (it is stored in the `fx` folder next to the map) and press **Place in Map** to put an `fx_origin` with it
