@@ -48,7 +48,7 @@ game.
 | [[Effects]] | Placing stock effects and making your own |
 | [[Sound]] | Placing sounds, your own sound files and reverb zones |
 | [Custom Shaders](Custom-Shaders) | Giving your map its own look, such as a toon style |
-| [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) | Branch preview: docked HLSL/node authoring, model selection and Game Lighting previews |
+| [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) | Docked HLSL/node authoring, model selection and Game Lighting previews |
 
 ## Building and testing
 

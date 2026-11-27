@@ -3,7 +3,7 @@
 A custom shader gives your map its own look, such as a cel-shaded toon style, by replacing how the game lights its
 surfaces. Custom shaders are an advanced feature: they are written in HLSL, the shading language of Direct3D.
 
-For the editor-only technique-set, vertex/pixel HLSL and node workspace on `codex/live-techset-editor`, see
+For the editor-only technique-set, vertex/pixel HLSL and node workspace, see
 [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs). It uses a dedicated Game Lighting preview and
 reversible map overrides; the map-shader workflow described below remains the route that participates in game builds.
 

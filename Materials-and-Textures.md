@@ -70,7 +70,7 @@ Press **Ctrl+Alt+M**, or right-click a material in the browser, to open **Materi
 
 **Tools > Techset Info** lists the shaders the game uses to draw the current material.
 
-On `codex/live-techset-editor`, **Open in Techset Editor** opens the material in the editor-only
+**Open in Techset Editor** opens the material in the editor-only
 [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) workspace. Use its material-slot selector to
 limit preview overrides without changing the map material assignment.
 

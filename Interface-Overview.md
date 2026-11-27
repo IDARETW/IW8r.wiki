@@ -40,7 +40,7 @@ folds the bottom panel away.
 A **Techsets** icon follows Materials. It opens a large workspace docked in the main
 content area, with authoring views on the left and a Game Lighting preview on the right. **Back to map** restores
 the previous layout. **Browse models** opens a selector with search, filters and a large thumbnail grid. See
-[Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) for the branch/PR status and full workflow.
+[Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) for the full workflow.
 
 ### The bottom panel
 

@@ -7,13 +7,15 @@ internal changes record their impact and validation here. Branch-only work is la
 
 | Source commit | Change covered |
 |---|---|
+| [89715cae](https://github.com/IDARETW/IW8r/commit/89715caee9a30106c3bcd16b7deb7c15e33abd08) | Merged [PR #2](https://github.com/IDARETW/IW8r/pull/2) (`fixup/stock-map-look`) into `main`: stock map look, foliage, decals, spline models, name matching and placement fixes (see below). |
+| [7e70147d](https://github.com/IDARETW/IW8r/commit/7e70147d65a92bd163aab196917fbf5116c909bd) | Merged [PR #1](https://github.com/IDARETW/IW8r/pull/1) (`codex/live-techset-editor`) into `main`: the [Live Techsets and Shader Graphs](Live-Techsets-and-Shader-Graphs) workspace (see below). |
 | [2d91e189](https://github.com/IDARETW/IW8r/commit/2d91e18972ac9d7cb6e5498828627451c9126948) | Stock maps in the editor: model surfaces the game never draws (such as the hidden surface on Shipment's small dumpsters) are no longer shown as white patches, and stock surfaces whose names only contain a tool word (sky-blue fences and window bars, clipboards) now show their textures. Brushes of your own maps that use such stock materials are now built instead of being left out as tool faces. Validated with editor renders of the Shipment dumpsters, core tests (184,593 checks), the interface tests (1,396 checks) and the start-up check. |
 | [1ad4b3bb](https://github.com/IDARETW/IW8r/commit/1ad4b3bbc1aad6f1e478fecb1a9e18685c45e525) | The build and Check Map warn when the haze hides most of the sky, which turns the sky grey in the game. Covered by [Sky, Fog and Atmosphere](Sky-Fog-and-Atmosphere) and [Troubleshooting](Troubleshooting). Validated with core tests (184,592 checks), the interface tests (1,397 checks) and the start-up check. |
 
 ## Stock map fixup branch
 
-The following commits are on the branch `fixup/stock-map-look`, in [PR #2](https://github.com/IDARETW/IW8r/pull/2).
-The branch is based on `main` and is not yet merged.
+The following commits belong to `fixup/stock-map-look`. [PR #2](https://github.com/IDARETW/IW8r/pull/2) merged
+them into `main` on 2026-11-25 (merge commit [89715cae](https://github.com/IDARETW/IW8r/commit/89715caee9a30106c3bcd16b7deb7c15e33abd08)).
 
 | Source commit | Change covered |
 |---|---|
